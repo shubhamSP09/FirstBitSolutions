@@ -80,7 +80,7 @@ public class MyArrayList {
     }
 
     // Remove element by index
-    public int remove(int idx) {
+    public void remove(int idx) {
 
         if (idx < 0 || idx >= index) {
             throw new IndexOutOfBoundsException("Invalid index");
@@ -94,12 +94,10 @@ public class MyArrayList {
 
         index--;
 
-        return removed;
     }
 
     // Check whether array is empty
-    public boolean isEmpty() {
-        return index == 0;
+    public void isEmpty() {
     }
 
     // Set (replace) element at a specific index
@@ -113,14 +111,13 @@ public class MyArrayList {
     }
 
     // Check whether element exists
-    public boolean contains(int el) {
+    public void contains(int el) {
 
         for (int i = 0; i < index; i++) {
             if (arr[i] == el) {
-                return true;
+                return;
             }
         }
 
-        return false;
     }
 }
