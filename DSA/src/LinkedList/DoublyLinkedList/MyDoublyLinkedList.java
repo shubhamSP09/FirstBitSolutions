@@ -1,7 +1,5 @@
 package LinkedList.DoublyLinkedList;
 
-import LinkedList.SinglyLinkedList.MySinglyLinkedList;
-
 public class MyDoublyLinkedList {
     Node start;
 
@@ -34,7 +32,7 @@ public class MyDoublyLinkedList {
         System.out.println("Node inserted!!!!");
     }
 
-    public void insertAtPostion(int data, int position){
+    public void insertAtPosition(int data, int position){
         if(position < 0) {
             System.out.println("Invalid Position");
             return;
@@ -85,7 +83,7 @@ public class MyDoublyLinkedList {
             position++;
         }
 
-        insertAtPostion(data, position);
+        insertAtPosition(data, position);
 
     }
 

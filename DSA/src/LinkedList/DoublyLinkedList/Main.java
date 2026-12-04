@@ -3,7 +3,7 @@ package LinkedList.DoublyLinkedList;
 import java.util.Scanner;
 
 public class Main {
-    public static void main(String[] args) {
+     static void main(String[] args) {
        MyDoublyLinkedList list = new MyDoublyLinkedList();
         Scanner sc = new Scanner(System.in);
         int choice;
@@ -45,7 +45,7 @@ public class Main {
                     int data = sc.nextInt();
                     System.out.println("Enter a positino: ");
                     int position = sc.nextInt();
-                    list.insertAtPostion(data, position);
+                    list.insertAtPosition(data, position);
                     break;
                 }
                 case 4: {
