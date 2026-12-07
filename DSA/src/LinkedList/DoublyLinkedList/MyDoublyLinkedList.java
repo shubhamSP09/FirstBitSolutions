@@ -32,6 +32,12 @@ public class MyDoublyLinkedList {
         System.out.println("Node inserted!!!!");
     }
 
+    public Node mergeTwoLists(Node list1, Node list2) {
+        Node itr = start;
+
+        return list1;
+    }
+
     public void insertAtPosition(int data, int position){
         if(position < 0) {
             System.out.println("Invalid Position");
